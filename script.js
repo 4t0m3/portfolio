@@ -14,13 +14,13 @@ function myMenuFunction() {
             navHeader.style.lineHeight = "70px";
         } else {
             navHeader.style.boxShadow = "none";
-            navHeader.style.Height = "90px";
+            navHeader.style.height = "90px";
             navHeader.style.lineHeight = "90px";
         }
     }
 /*-------- TYPING EFFECT -----------*/
     var typingEffect = new Typed(".typedText",{
-        strings : ["Erwann Irouche","IT Student","Cybersecurity Engineer],
+        strings : ["Erwann Irouche","GRC Analyst","Cybersecurity Apprentice"],
         loop : true,
         typeSpeed : 100,
         backSpeed : 80,
@@ -77,7 +77,7 @@ function scrollActive() {
 
     const link = document.querySelector('.nav-menu a[href*=' + sectionId + ']');
     
-    if (link) { // Vérification si le lien existe avant d'ajouter ou retirer la classe
+    if (link) { // Check that the link exists before toggling the class
       if (scrollY > sectionTop && scrollY <= sectionTop + sectionHeight) { 
         link.classList.add('active-link');
       } else {
