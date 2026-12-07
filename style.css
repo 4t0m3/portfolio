@@ -64,6 +64,14 @@ nav a{display:block;padding:14px 6vw}
 .project:hover h3,.project:hover p,.project:hover span{color:#fff}
 .project{background:linear-gradient(var(--accent),var(--accent)) bottom/100% 0 no-repeat var(--surface)}
 .project h3,.project p,.project span{transition:color .25s ease-out}
+/* Hero layout */
+.hero{min-height:min(80vh,680px);display:grid;grid-template-columns:1.4fr 1fr;align-items:center;gap:48px;padding-top:70px}
+.intro{display:flex;flex-direction:column;gap:16px}
+.glance h2{font-size:1.2rem;margin-bottom:16px}
+.glance dt{font-size:.85rem;color:var(--accent);font-weight:500}
+.glance dd{margin-bottom:12px}
+.glance dd:last-child{margin-bottom:0}
+@media(max-width:900px){.hero{grid-template-columns:1fr;padding:110px 0 24px;min-height:0;gap:32px}}
 @media(prefers-reduced-motion:reduce){
 html{scroll-behavior:auto}
 *{transition:none!important}
