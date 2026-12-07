@@ -29,7 +29,7 @@ h3{font-size:1.1rem;font-weight:500;margin-bottom:8px}
 .timeline ul{padding-left:18px;color:var(--muted)}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 .card{background:var(--surface);border:1px solid #e3e1da;border-radius:12px;padding:24px;color:var(--text)}
-.card.featured{border-color:var(--accent)}
+
 .card ul{list-style:none;color:var(--muted)}
 .project{text-decoration:none}
 .project p{color:var(--muted);margin-bottom:12px}
@@ -59,11 +59,9 @@ nav a{display:block;padding:14px 6vw}
 }
 /* Card hover */
 .card,.js .card.reveal{transition:opacity .45s var(--ease),transform .25s var(--ease),box-shadow .25s ease-out,border-color .2s ease-out,background-size .35s var(--ease)}
-@media(hover:hover){
 .card:hover,.js .card.reveal.visible:hover{transform:translateY(-6px) scale(1.02);border-color:var(--accent);box-shadow:0 0 0 1px var(--accent),0 0 22px 4px rgba(80,120,255,.55),0 0 48px 10px rgba(80,120,255,.25)}
 .project:hover{background-size:100% 100%}
 .project:hover h3,.project:hover p,.project:hover span{color:#fff}
-}
 .project{background:linear-gradient(var(--accent),var(--accent)) bottom/100% 0 no-repeat var(--surface)}
 .project h3,.project p,.project span{transition:color .25s ease-out}
 @media(prefers-reduced-motion:reduce){
