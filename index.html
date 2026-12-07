@@ -1,194 +1,65 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portfolio of Erwann Irouche, junior cybersecurity GRC analyst (ISO 27001, NIS2, DORA).">
-    <meta name="keywords" content="cybersecurity, GRC, ISO 27001, NIS2, DORA, risk, compliance, portfolio">
-    <meta name="author" content="Erwann IROUCHE">
-      
-    <title>Portfolio - Erwann Irouche</title>
-    <!--------------UNICONS---------------->
-    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.8/css/line.css">
-    <!--------------CSS---------------->
-    <link rel="stylesheet" href="style.css">
-    <!--------------FAVICON---------------->
-    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
-    <!--------------JS---------------->
-    <script defer src="script.js"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Erwann Irouche, junior cybersecurity GRC analyst (ISO 27001, NIS2, DORA).">
+  <meta name="author" content="Erwann IROUCHE">
+  <title>Portfolio - Erwann Irouche</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
 </head>
 <body>
-    <div class="container">
-    <!-------------- HEADER ---------------->
-        <nav id="header">
-            <div class="nav-logo">
-                <p class="nav-name">Atom</p>
-                <span>.</span>
-            </div>
-            <div class="nav-menu" id="myNavMenu">
-                <ul class="nav_menu_list">
-                    <li class="nav_list">
-                        <a href="#home" class="nav-link active-link">Home</a>
-                        <div class="circle"></div>
-                    </li>
-                    <li class="nav_list">
-                        <a href="#about" class="nav-link">About</a>
-                        <div class="circle"></div>
-                    </li>
-                    <li class="nav_list">
-                        <a href="#skills" class="nav-link">Skills</a>
-                        <div class="circle"></div>
-                    </li>
-                    <li class="nav_list">
-                        <a href="#projects" class="nav-link">Projects</a>
-                        <div class="circle"></div>
-                    </li>
-                    <li class="nav_list">
-                        <a href="#contact" class="nav-link">Contact</a>
-                        <div class="circle"></div>
-                    </li>
-                </ul>
-            </div>
-            <div class="nav-button">
-                <a href="CV.pdf" class="btn" target="_blank">
-                    Download CV <i class="uil uil-file-alt"></i>
-                </a>
-            </div>            
-            <div class="nav-menu-btn">
-                <i class="uil uil-bars" onclick="myMenuFunction()"></i>
-            </div>
-        </nav>
-
-    <!-------- MAIN ----------->  
-        <main class="wrapper">
-            <!-------- FEATURED BOX ----------->  
-            <section class="featured-box" id="home">
-                <div class="featured-text">
-                    <div class="featured-text-card">
-                        <span>Hello World,</span>
-                    </div>
-                    <div class="featured-name">
-                        <span class="typedText"></span>
-                    </div>
-                    <div class="featured-text-info">
-                        <p>Junior Cybersecurity GRC Analyst | Apprentice at Heomi | MSc student, Paris-Saclay</p>
-                    </div>
-                    <div class="featured-text-btn">
-                        <a href="CV.pdf" class="button" target="_blank">
-                            Download CV <i class="uil uil-file-alt"></i>
-                        </a>
-                    </div>
-                    <div class="social_icons">
-                        <a href="https://github.com/4t0m3" class="icons"><i class="uil uil-github"></i></a>
-                        <a href="https://www.linkedin.com/in/erwann-i/" class="icons"><i class="uil uil-linkedin"></i></a>
-                    </div>
-                    
-                </div>
-                <div class="scroll-icon-bx">
-                    <a href="#about" class="scroll-btn">
-                        <i class="uil uil-mouse-alt"></i>
-                        <p>Scroll Down</p>
-                    </a>
-                </div>
-            </section>
-
-            <!-------- ABOUT ----------->  
-            <section class="section" id="about">
-                <div class="top-header">
-                    <h1>About Me</h1>
-                </div>
-                <div class="row">
-                    <div class="col">
-                        <div class="about-info">
-                            <h3>My introduction</h3>
-                            <p>Cybersecurity apprentice reporting to the CISO, and MSc student in IT, Networks and Systems (cybersecurity track) at UVSQ, Université Paris-Saclay. I focus on Governance, Risk and Compliance, backed by hands-on experience in security operations and IAM. I am looking for a permanent GRC analyst or consultant position from September 2027.</p>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            <!-------- SKILLS SECTION -------->  
-            <section class="section" id="skills">
-                <div class="top-header">
-                    <h1>Skills</h1>
-                </div>
-                <div class="cards">
-                    <div class="card">
-                        <i class="uil uil-balance-scale"></i>
-                        <h2>GRC</h2>
-                        <p>- ISO 27001 / 27002 / 27005</p>
-                        <p>- NIS2, DORA, GDPR, NIST</p>
-                        <p>- Security policies & procedures</p>
-                        <p>- Third-party risk management (TPRM)</p>
-                        <p>- Audit preparation & evidence review</p>
-                    </div>
-                    <div class="card">
-                        <i class="uil uil-shield-check"></i>
-                        <h2>Security Operations</h2>
-                        <p>- Wazuh, Microsoft Defender XDR / MDI</p>
-                        <p>- Darktrace, EDR alert investigation</p>
-                        <p>- Threat intelligence, MISP</p>
-                        <p>- Cloudflare WAF, Nmap</p>
-                    </div>
-                    <div class="card">
-                        <i class="uil uil-cloud"></i>
-                        <h2>Cloud & IAM</h2>
-                        <p>- AWS Security Hub, GuardDuty</p>
-                        <p>- AWS Inspector, Macie</p>
-                        <p>- Microsoft 365, Entra ID</p>
-                        <p>- Active Directory, SSO, MFA</p>
-                    </div>
-                    <div class="card">
-                        <i class="uil uil-desktop"></i>
-                        <h2>Automation & Code</h2>
-                        <p>- Python, PowerShell, Bash</p>
-                        <p>- n8n workflows</p>
-                        <p>- Docker</p>
-                        <p>- Golang</p>
-                    </div>
-                    <div class="card">
-                        <i class="uil uil-server"></i>
-                        <h2>Networks & Systems</h2>
-                        <p>- Windows & Linux</p>
-                        <p>- Routing & switching</p>
-                        <p>- Firewall configuration</p>
-                        <p>- VMware, Hyper-V, Proxmox</p>
-                    </div>
-                    <div class="card">
-                        <i class="uil uil-chart-pie"></i>
-                        <h2>Management & Languages</h2>
-                        <p>- Project management (Jira, Tempo)</p>
-                        <p>- Agile methods</p>
-                        <p>- French (native)</p>
-                        <p>- English (B2/C1)</p>
-                    </div>
-                </div>
-            </section>
-            <!-------- PROJECT BOX ----------->
-            <section class="section" id="projects">
-                <div class="top-header">
-                    <h1>Projects</h1>
-                </div>
-                <div class="project-container">
-                    <div class="project-box">
-                        <i class="fas fa-terminal"></i>
-                        <h3><a href="https://github.com/4t0m3/Aggregate-log-level">Aggregate log-level</a></h3>
-                        <label>Bash</label>
-                    </div>
-                    <div class="project-box">
-                        <i class="fab fa-golang"></i>
-                        <h3><a href="https://github.com/4t0m3/MyGB">Gobuster</a></h3>
-                        <label>Gobuster in Golang</label>
-                    </div>
-                    <div class="project-box">
-                        <i class="uil uil-briefcase-alt"></i>
-                        <h3><a href="https://github.com/4t0m3/portfolio">Portfolio</a></h3>
-                        <label>Code Source</label>
-                    </div>
-                </div>
-            </section>            
-            <!-------- CONTACT BOX ----------->  
-            <section class="section" id="contact">
+<header id="header">
+  <a class="logo" href="#home">Atom<span>.</span></a>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu">☰</button>
+  <nav id="menu" aria-label="Main"><ul><li><a href="#experience">Experience</a></li><li><a href="#skills">Skills</a></li><li><a href="#projects">Projects</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+</header>
+<main>
+  <section class="hero" id="home">
+    <h1 class="reveal">Erwann Irouche</h1>
+    <p class="role reveal">Junior Cybersecurity GRC Analyst</p>
+    <p class="reveal">Apprentice at Heomi · MSc student, Paris-Saclay<br>Available for a permanent position from September 2027</p>
+    <div class="actions reveal">
+      <a class="button" href="CV.pdf" target="_blank" rel="noopener">Download CV</a>
+      <a href="https://www.linkedin.com/in/erwann-i/">LinkedIn</a>
+      <a href="https://github.com/4t0m3">GitHub</a>
+    </div>
+  </section>
+  <section class="section" id="experience">
+    <h2>Experience &amp; Education</h2>
+    <ol class="timeline">
+      <li class="reveal"><span>September 2025 – September 2027</span><h3>Cybersecurity GRC Apprentice · Heomi</h3>
+        <ul><li>Led the response to a third-party security questionnaire, with evidence review against ISO 27002.</li>
+        <li>Wrote and reviewed security policies and procedures aligned with ISO standards.</li>
+        <li>Automated threat intelligence with an n8n workflow.</li>
+        <li>Project lead for an internal IAM platform, currently in development.</li></ul></li>
+      <li class="reveal"><span>2025 – 2027 (expected)</span><h3>MSc in IT, Networks and Systems, cybersecurity track</h3><p>UVSQ, Université Paris-Saclay · apprenticeship</p></li>
+    </ol>
+  </section>
+  <section class="section" id="skills">
+    <h2>Skills</h2>
+    <div class="grid">
+      <article class="card reveal featured"><h3>GRC</h3><ul><li>ISO 27001 / 27002 / 27005</li><li>NIS2, DORA, GDPR, NIST</li><li>Security policies & procedures</li><li>Third-party risk management (TPRM)</li><li>Audit preparation & evidence review</li></ul></article>
+      <article class="card reveal"><h3>Security Operations</h3><ul><li>Wazuh, Microsoft Defender XDR / MDI</li><li>Darktrace, EDR alert investigation</li><li>Threat intelligence, MISP</li><li>Cloudflare WAF, Nmap</li></ul></article>
+      <article class="card reveal"><h3>Cloud & IAM</h3><ul><li>AWS Security Hub, GuardDuty</li><li>AWS Inspector, Macie</li><li>Microsoft 365, Entra ID</li><li>Active Directory, SSO, MFA</li></ul></article>
+      <article class="card reveal"><h3>Automation & Code</h3><ul><li>Python, PowerShell, Bash</li><li>n8n workflows</li><li>Docker</li><li>Golang</li></ul></article>
+      <article class="card reveal"><h3>Networks & Systems</h3><ul><li>Windows & Linux</li><li>Routing & switching</li><li>Firewall configuration</li><li>VMware, Hyper-V, Proxmox</li></ul></article>
+      <article class="card reveal"><h3>Management & Languages</h3><ul><li>Project management (Jira, Tempo)</li><li>Agile methods</li><li>French (native)</li><li>English (B2/C1)</li></ul></article>
+    </div>
+  </section>
+  <section class="section" id="projects">
+    <h2>Projects</h2>
+    <div class="grid">
+      <a class="card project reveal" href="https://github.com/4t0m3/Aggregate-log-level"><h3>Aggregate log-level</h3><p>Bash</p><span aria-hidden="true">View on GitHub →</span></a>
+      <a class="card project reveal" href="https://github.com/4t0m3/MyGB"><h3>Gobuster</h3><p>Gobuster in Golang</p><span aria-hidden="true">View on GitHub →</span></a>
+      <a class="card project reveal" href="https://github.com/4t0m3/portfolio"><h3>Portfolio</h3><p>Source code</p><span aria-hidden="true">View on GitHub →</span></a>
+    </div>
+  </section>
+  <section class="section" id="contact">
                 <div class="top-header">
                   <h1>Contact Me</h1>
                   <span>Do you have a project in mind? Contact me here!</span>
@@ -196,8 +67,8 @@
                 <div class="row">
                   <div class="col">
                     <div class="contact-info">
-                      <h2>Find me <i class="uil uil-arrow-down"></i></h2>
-                      <p><i class="uil uil-envelope"></i> Email: erwann.i69@gmail.com</p>
+                      <h2>Find me</h2>
+                      <p> Email: erwann.i69@gmail.com</p>
                     </div>
                   </div>
                   <div class="col">
@@ -210,49 +81,13 @@
                             <textarea placeholder="Message"></textarea>
                         </div>
                         <div class="form-button">
-                            <button class="btn">Send <i class="uil uil-message"></i></button>
+                            <button class="btn">Send</button>
                         </div>
                     </div>
                   </div>
                 </div>
             </section>
-        </main>   
-        <!-- --------------- FOOTER --------------- -->
-    <footer>
-        <div class="top-footer">
-            <p>Erwann Irouche .</p>
-        </div>
-        <div class="middle-footer">
-            <ul class="footer-menu">
-                <li class="footer_menu_list">
-                    <a href="#home">Home</a>
-                </li>
-                <li class="footer_menu_list">
-                    <a href="#about">About</a>
-                </li>
-                <li class="footer_menu_list">
-                    <a href="#skills">Skills</a>
-                </li>
-                <li class="footer_menu_list">
-                    <a href="#projects">Projects</a>
-                </li>
-                <li class="footer_menu_list">
-                    <a href="#contact">Contact</a>
-                </li>
-            </ul>
-        </div>
-        <div class="footer-social-icons">
-            <a href="https://github.com/4t0m3"><div class="icon"><i class="uil uil-github"></i></div></a>
-            <a href="https://www.linkedin.com/in/erwann-i/"><div class="icon"><i class="uil uil-linkedin"></i></div></a>
-        </div>
-        <div class="bottom-footer">
-            <p>Copyright &copy; <a href="#home" style="text-decoration: none;">Erwann Irouche</a> - All rights reserved</p>
-        </div>
-    </footer>
-    </div>
-    <script src="https://kit.fontawesome.com/50e935e823.js" crossorigin="anonymous"></script>
-    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
-    <script src="https://unpkg.com/scrollreveal"></script>
-
+</main>
+<footer><p>© Erwann Irouche</p><a href="#home">Back to top</a></footer>
 </body>
-</html>
+</html>
